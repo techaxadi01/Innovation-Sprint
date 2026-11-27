@@ -1,0 +1,30 @@
+================================================================================
+NEOSTATS TECHNOLOGIES - EMPLOYEE HR HANDBOOK & POLICIES (2026 EDITION)
+================================================================================
+
+1. INTRODUCTION & ONBOARDING PROCESS
+Welcome to NeoStats Technologies! All newly hired team members must complete the mandatory HR Onboarding Process during their first week:
+- Day 1: HR documentation, identity verification, background check confirmation, and issuance of enterprise credentials and corporate laptop.
+- Day 2: IT security orientation, VPN setup, multi-factor authentication (MFA) registration, and Git repository access provisioning.
+- Day 3-5: Departmental induction, meeting with assigned mentor, and walkthrough of current quarter team objectives.
+- Probationary Period: All regular full-time appointments are subject to a standard 90-day probationary review period, followed by a formal 3-month performance assessment.
+
+2. ANNUAL LEAVE POLICY & TIME OFF
+NeoStats provides comprehensive paid time off to support work-life harmony:
+- Paid Time Off (PTO): Regular employees accrue 20 working days of paid leave per calendar year (1.67 days accrued per completed month of service).
+- Casual/Personal Leave: 8 days per year for sudden personal obligations or family emergencies.
+- Sick Leave: 10 days of paid sick leave annually. Medical certificates are required for absences exceeding 3 consecutive business days.
+- Public Holidays: NeoStats observes 12 mandatory gazetted public holidays annually as declared in the enterprise calendar.
+- Bereavement Leave: Up to 5 consecutive paid business days in the unfortunate event of the loss of an immediate family member.
+- Leave Rollover: A maximum of 10 unused PTO days can be rolled over to the subsequent calendar year. Unused rollover days expire on March 31st if unutilized.
+
+3. WORKING HOURS, HYBRID MODEL & OVERTIME
+- Standard Hours: Standard work week consists of 40 hours, Monday through Friday, 9:00 AM to 6:00 PM with a 1-hour lunch break.
+- Hybrid Work Policy: NeoStats operates on a 3-2 flexible hybrid schedule: 3 days on-campus collaborative work and 2 days remote work per week.
+- Core Working Hours: All team members must be available on communication channels (Slack/Teams) during core collaboration hours from 10:30 AM to 4:30 PM.
+
+4. HEALTH INSURANCE & WELLNESS BENEFITS
+- Group Health Insurance: Comprehensive medical insurance coverage up to $10,000 (INR 8,00,000) for the employee, spouse, and up to two dependent children.
+- Annual Health Screening: 100% reimbursed annual health checkup at accredited partner diagnostic facilities.
+- Mental Wellness Assistance: Access to confidential counseling services and 24/7 mental wellness helplines.
+- Professional Learning Allowance: An annual budget of $1,000 per employee for approved technical certifications, conferences, and books.

@@ -1,0 +1,22 @@
+================================================================================
+NEOSTATS TECHNOLOGIES - ENTERPRISE IT & DATA SECURITY POLICY (2026)
+================================================================================
+
+1. AUTHENTICATION & ACCESS CONTROL
+- Password Standards: Passwords must be a minimum of 14 characters, combining uppercase, lowercase, numbers, and symbols. Passwords must be updated every 90 days.
+- Multi-Factor Authentication (MFA): Mandatory MFA enforcement on all enterprise accounts (Google Workspace, GitHub, AWS, and VPN). Hardware security keys (YubiKeys) or authenticator apps (TOTP) are approved; SMS-based OTP is prohibited.
+- Session Timeouts: Inactive enterprise workstation sessions must automatically lock after 10 minutes of inactivity.
+
+2. REMOTE ACCESS & VPN GUIDELINES
+- All remote connections accessing internal servers, databases, or code repositories must tunnel through the NeoStats Enterprise WireGuard VPN.
+- Direct SSH exposure to public IP addresses is strictly prohibited and flagged by automated security compliance monitors.
+
+3. DATA CLASSIFICATION & CONFIDENTIALITY
+Information within NeoStats is classified into three tiers:
+- Tier 1 (Public): Marketing materials, public documentation, open-source repositories.
+- Tier 2 (Internal): Internal technical documentation, project roadmaps, employee directories.
+- Tier 3 (Restricted / Confidential): Customer personally identifiable information (PII), proprietary AI weights, API master keys, and financial audits. Tier 3 data must be encrypted both in transit (TLS 1.3) and at rest (AES-256).
+
+4. INCIDENT RESPONSE & REPORTING
+- In the event of suspected malware, unauthorized access attempts, or lost hardware, employees must notify the Security Operations Center (SOC) at security@neostats.internal within 60 minutes.
+- The incident response team operates 24/7/365 with an SLA of 15 minutes for critical containment actions.

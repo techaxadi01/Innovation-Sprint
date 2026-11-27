@@ -1,0 +1,36 @@
+================================================================================
+PROJECT PROPOSAL: ENTERPRISE INTELLIGENT MULTI-MODE CONVERSATIONAL AI AGENT
+CLIENT / SPONSOR: NEOSTATS INNOVATION SPRINT (CHRIST UNIVERSITY)
+VERSION: 1.0 | DATE: JUNE 2026
+================================================================================
+
+1. EXECUTIVE SUMMARY & OBJECTIVE
+The goal of this initiative is to build and deploy an Enterprise Intelligent Conversational AI Agent capable of orchestrating across three distinct knowledge sources:
+1. Internal parametric LLM knowledge (General Chat Mode)
+2. Live internet knowledge via web search (Web Search Mode)
+3. Internal proprietary enterprise repositories via Retrieval-Augmented Generation (RAG Mode)
+
+The solution solves conversational context fragmentation by incorporating stateful short-term memory (session continuity and pronoun resolution) and long-term SQLite memory persistence for user profiles, session tracking, and frequent topic identification.
+
+2. SYSTEM ARCHITECTURE & COMPONENTS
+The architecture is structured into 5 foundational tiers:
+- UI Tier: Streamlit-based interactive web interface featuring real-time streaming tokens, source citation cards, mode toggles, and session sidebar controls.
+- Orchestration Tier: LangGraph stateful execution engine that parses user intent and routes queries to either General LLM, Web Search, or Enterprise RAG without redundant tool invocations.
+- Search Tier: DuckDuckGo Search integration delivering real-time web results, snippets, and URL attribution within <3 seconds latency.
+- Retrieval Tier (RAG): High-speed vector retrieval system utilizing document chunking (500 tokens with 50-token overlap) and vector search returning top-k matching passages within <1 second latency.
+- Storage & Memory Tier: SQLite database schema storing conversational threads, user interaction preferences, and topic frequency analytics.
+
+3. TECH STACK SPECIFICATIONS
+- Frontend: Streamlit 1.35+ with responsive custom CSS.
+- Orchestrator: LangGraph StateGraph workflow engine.
+- Language Models: Groq Open-Source LLMs (Llama 3 8B Instruct, Llama 3.3 70B) with local Ollama support.
+- Embeddings: HuggingFace BAAI/bge-small-en-v1.5 and fast cosine vector spaces.
+- Vector Indexing: ChromaDB / In-Memory Vector Store for sub-second retrieval.
+- Web Intelligence: DuckDuckGo open search engine (free, no rate limit keys required).
+
+4. DELIVERABLES & SUCCESS METRICS
+- Deliverable 1: Source code repository with modular Python architecture.
+- Deliverable 2: Streamlit Application meeting all 3 operational modes.
+- Deliverable 3: Pre-indexed enterprise documents and support for dynamic user file uploads (PDF/DOCX/TXT).
+- Deliverable 4: Strict RAG grounding metric (zero hallucinations; citations linked to document source and chunk ID).
+- Non-functional SLA: End-to-end response latency under 5.0 seconds.
