@@ -63,7 +63,7 @@ flowchart TD
     subgraph KnowledgeBase ["Enterprise Knowledge Tier"]
         Docs[📄 Documents: HR Handbook, Proposals, Security]
         Chunker[✂️ Text Splitter: 500 Char Chunks / 50 Overlap]
-        VecDB[(⚡ Vector DB / Cosine Space)]
+        VecDB[(SQLite Vector Store / Cosine Space)]
         Docs --> Chunker --> VecDB
     end
 
@@ -119,7 +119,7 @@ The agent utilizes a compiled **LangGraph `StateGraph`**. It performs semantic i
 │   ├── agent.py                # LangGraph stateful orchestrator & intent router
 │   ├── config.py               # Application configuration and constants
 │   ├── memory.py               # Short-Term & Long-Term SQLite memory manager
-│   ├── rag_engine.py           # Enterprise RAG pipeline (chunking, vector index, citations)
+│   ├── rag_engine.py           # SQLite-backed RAG pipeline (chunking, vector store, citations)
 │   ├── web_search.py           # DuckDuckGo search integration with failover backends
 │   └── llm_provider.py         # Unified LLM provider (Groq Llama 3 & Smart Local Engine)
 ├── data/
@@ -127,7 +127,7 @@ The agent utilizes a compiled **LangGraph `StateGraph`**. It performs semantic i
 │   │   ├── hr_handbook.txt     # Onboarding, leave policies, working hours, benefits
 │   │   ├── project_proposal.txt# Architecture, tiers, deliverables, tech stack
 │   │   └── it_security_policy.txt # Passwords, MFA, VPN, data classification
-│   └── memory.db               # SQLite database for persistent memory
+│   └── memory.db               # SQLite database for persistent memory and RAG vector store
 ├── tests/
 │   └── test_agent.py           # Comprehensive unit tests for all 3 modes and memory
 ├── requirements.txt            # Dependency specifications

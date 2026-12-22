@@ -25,7 +25,7 @@ The architecture is structured into 5 foundational tiers:
 - Orchestrator: LangGraph StateGraph workflow engine.
 - Language Models: Groq Open-Source LLMs (Llama 3 8B Instruct, Llama 3.3 70B) with local Ollama support.
 - Embeddings: HuggingFace BAAI/bge-small-en-v1.5 and fast cosine vector spaces.
-- Vector Indexing: ChromaDB / In-Memory Vector Store for sub-second retrieval.
+- Vector Indexing: SQLite Vector Store (TF-IDF cosine similarity) for sub-second persistent retrieval.
 - Web Intelligence: DuckDuckGo open search engine (free, no rate limit keys required).
 
 4. DELIVERABLES & SUCCESS METRICS

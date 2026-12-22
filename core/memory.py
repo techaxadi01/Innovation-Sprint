@@ -204,7 +204,7 @@ class MemoryManager:
         Lightweight entity & topic extractor for Long-Term Memory tracking.
         Finds key noun phrases / tech terms.
         """
-        keywords = re.findall(r"\b[A-Z][a-zA-Z0-9_\-\.\+]{2,}\b|\b(?:AI|LLM|RAG|LangGraph|Python|Chroma|Vector|DuckDuckGo|Streamlit|Leave|Onboarding|Policy|Security|Docker|API)\b", text, re.IGNORECASE)
+        keywords = re.findall(r"\b[A-Z][a-zA-Z0-9_\-\.\+]{2,}\b|\b(?:AI|LLM|RAG|LangGraph|Python|SQLite|Vector|DuckDuckGo|Streamlit|Leave|Onboarding|Policy|Security|Docker|API)\b", text, re.IGNORECASE)
         stopwords = {"What", "Who", "Where", "When", "Why", "How", "Tell", "Explain", "Does", "This", "That", "The", "Can", "Could", "Should"}
         
         filtered = [k.capitalize() for k in keywords if k.capitalize() not in stopwords and len(k) > 2]

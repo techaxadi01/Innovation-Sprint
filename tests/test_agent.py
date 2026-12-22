@@ -22,9 +22,14 @@ class TestMultiModeAgent(unittest.TestCase):
         stats = self.rag.get_stats()
         self.assertGreater(stats["total_documents"], 0, "Should have indexed sample documents")
         self.assertGreater(stats["total_chunks"], 0, "Should have produced chunks")
+        self.assertEqual(stats["storage_backend"], "SQLite")
+
+        # Verify persistence reload directly from SQLite
+        reloaded = EnterpriseRAGEngine(docs_dir=self.rag.docs_dir, db_path=self.rag.db_path)
+        self.assertEqual(reloaded.get_stats()["total_chunks"], stats["total_chunks"])
 
         # Query leave policy
-        res = self.rag.retrieve("What is the company leave policy?")
+        res = reloaded.retrieve("What is the company leave policy?")
         self.assertLess(res["latency"], 1.0, f"Retrieval latency must be < 1s, got {res['latency']}s")
         self.assertTrue(res["is_grounded"], "Leave policy query should be grounded")
         self.assertGreater(len(res["chunks"]), 0)
