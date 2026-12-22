@@ -9,12 +9,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 DOCS_DIR = DATA_DIR / "documents"
 DB_PATH = DATA_DIR / "memory.db"
-CHROMA_DIR = DATA_DIR / "chroma_store"
 
 # Ensure directories exist
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 DOCS_DIR.mkdir(parents=True, exist_ok=True)
-CHROMA_DIR.mkdir(parents=True, exist_ok=True)
 
 # LLM Defaults
 DEFAULT_GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.1-8b-instant")

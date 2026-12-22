@@ -221,7 +221,7 @@ st.markdown("""
     </div>
     <div class="hero-subtitle">
         An enterprise-grade stateful agent capable of dynamic tool routing between 
-        <b>General LLM</b>, <b>Live Web Search</b> (DuckDuckGo), and <b>Enterprise RAG</b> (ChromaDB/Cosine Space)
+        <b>General LLM</b>, <b>Live Web Search</b> (DuckDuckGo), and <b>Enterprise RAG</b> (TF-IDF Cosine Space)
         with persistent SQLite memory.
     </div>
 </div>

@@ -1,6 +1,6 @@
 import time
 from typing import List, Dict, Any, Optional
-from duckduckgo_search import DDGS
+from ddgs import DDGS
 
 class WebSearchTool:
     """
