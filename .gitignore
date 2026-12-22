@@ -1,47 +1,70 @@
-# Python Bytecode & Cache
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+pip-log.txt
 
-# Virtual Environments
-venv/
+# Virtual environments
 .venv/
+venv/
 env/
 ENV/
-env.bak/
-venv.bak/
 
-# Environment Variables & Secrets
+# Testing & tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
 *.key
 *.pem
 
-# SQLite & Persistent Local Databases
-*.db
-*.sqlite
-*.sqlite3
-data/memory.db
-data/chroma_store/
+# Logs
+*.log
 
-# Streamlit Local Configurations & Cache
+# Streamlit
 .streamlit/secrets.toml
 
-# IDE & Editor Settings
+# Databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Runtime data
+data/memory.db
+
+# OS
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# OS Specific
-Thumbs.db
-Desktop.ini
-.DS_Store
-
-# Testing & Coverage
-.pytest_cache/
-.coverage
-htmlcov/
+*~
+*.suo
+*.user
